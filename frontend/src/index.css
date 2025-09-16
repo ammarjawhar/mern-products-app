@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* الوضع الافتراضي */
+body {
+  @apply min-h-screen bg-white dark:bg-slate-900 text-white transition-colors duration-300;
+}
+
